@@ -1,0 +1,254 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background-color:#111;
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background: url('../images/SBG2.jpg') no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 0.1rem 3rem;
+  z-index: 99999;
+}
+
+.logo img {
+  height: 90px;
+  margin-top: 50px;
+  margin-left: 70px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+  color: #00c3ff;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block; 
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  top: 100%;
+  left: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  white-space: nowrap; 
+  min-width: 100%;  
+}
+
+.dropdown-menu li {
+  padding: 8px 16px;
+}
+
+.dropdown-menu li a {
+  color: #333;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #f5f5f5;
+}
+
+/* Submenu wrapper */
+.dropdown-sub {
+  position: relative;
+}
+
+/* Hide second level by default */
+.dropdown-submenu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: white;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  min-width: 180px;
+}
+
+/* Show second level on hover */
+.dropdown-sub:hover > .dropdown-submenu {
+  display: block;
+}
+
+/* Link styles for submenu */
+.dropdown-submenu li {
+  padding: 8px 16px;
+}
+
+.dropdown-submenu li a {
+  color: #333;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-submenu li a:hover {
+  background-color: #f5f5f5;
+}
+
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  max-width: 1070px;
+}
+
+.hero-content h3 {
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: #ccc;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 0.5rem 0 1rem;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.intro-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #ddd;
+  margin-bottom: 2rem;
+  text-align: justify;
+}
+
+.enroll-btn {
+  display: inline-block;
+  background-color: transparent;
+  border: 2px solid #1800cc;
+  color: #fff;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  backdrop-filter: blur(3px);
+}
+
+.enroll-btn:hover {
+  background-color: #1800cc;
+  color: #fff;
+}
+
+.site-footer {
+  background-color: #202020;
+  color: #fff;
+  font-family: 'Roboto', sans-serif;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-column {
+  flex: 1 1 220px;
+}
+
+.footer-column.wide {
+  flex: 1 1 300px;
+}
+
+.footer-column h3 {
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  line-height: 1.8;
+}
+
+.footer-column ul li i {
+  margin-right: 6px;
+  color: #00c3ff;
+}
+
+.footer-column a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #00c3ff !important;
+}
+
+.footer-socials a {
+  margin-right: 12px;
+  display: inline-block;
+}
+
+.footer-socials img {
+  width: 24px;
+  height: 24px;
+  margin-top: 15px;
+  transition: transform 0.3s;
+}
+
+.footer-socials img:hover {
+  transform: scale(1.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 2px solid #333;
+  padding-top: 20px;
+}
